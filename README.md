@@ -3,6 +3,7 @@
 <img align="right" src="https://static.wikia.nocookie.net/shipping/images/8/87/XiaoLumi_Sweet_Paradise.png" style="width: 300px;">
 
 [![License](https://img.shields.io/github/license/nascentlights/xiaolumibot?style=for-the-badge)](https://github.com/nascentlights/xiaolumibot/blob/main/LICENSE)
+![Quote](https://img.shields.io/badge/quote_count-275-71dec4.svg?style=for-the-badge)
 [![Status](https://img.shields.io/badge/status-offline-ebc771.svg?style=for-the-badge)](https://twitter.com/xiaolumibot)
 
 [@xiaolumibot](https://twitter.com/xiaolumibot) is a Twitter bot that tweets quotes of the ship between Xiao and Lumine from Genshin Impact, known as [XiaoLumi](https://shipping.fandom.com/wiki/XiaoLumi). More quotes will be added over time. (<u>Last Updated:</u> February 2, 2025)
